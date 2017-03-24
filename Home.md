@@ -2,7 +2,7 @@ SListener Readme
 
 By:qq1800@gmail.com
 
-       Serial Listener is a serial terminal listener tool, which is a replacement of terminal emulator (communication program) TeraTerm. It support get log information from:
+Serial Listener is a serial terminal listener tool, which is a replacement of terminal emulator (communication program) TeraTerm. It support get log information from:
 
 •	Serial port connections.
 
