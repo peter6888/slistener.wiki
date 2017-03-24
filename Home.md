@@ -12,8 +12,10 @@ With Serial Listener, user can
 •	Clear whole buffer, Clear Screen
 •	Start and Stop Captuer 
 ![About Window](https://raw.githubusercontent.com/peter6888/slistener/master/wiki_image/About.png)
+
 •	Main Window
  ![MainWindow](https://raw.githubusercontent.com/peter6888/slistener/master/wiki_image/MainWindow.png)
+
 •	Support IP:Port connection and Serial Port:COM1 connectiong
  ![Connect To](https://raw.githubusercontent.com/peter6888/slistener/master/wiki_image/ConnectTo.png)
 
